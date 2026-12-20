@@ -50,6 +50,19 @@ Built-in stores
     pattern-based deletion of keys.
 
 
+
+Community stores
+----------------
+
+The following stores are maintained by the community and are not part of Litestar itself:
+
+`beat-litestar <https://github.com/psrockstar098/beat-erlang/tree/main/integrations/litestar>`_
+    A store (``BeatStore``) backed by `BEAT <https://github.com/psrockstar098/beat-erlang>`_, a Zig
+    key/value and pub/sub server. It implements the
+    :class:`NamespacedStore <litestar.stores.base.NamespacedStore>` interface, offering namespacing
+    and expiry, and the same package also provides a :doc:`channels backend</usage/channels>`, so a
+    single BEAT server can replace Redis for sessions, caching and channels.
+
 Interacting with a store
 ------------------------
 
