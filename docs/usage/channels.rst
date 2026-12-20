@@ -429,6 +429,20 @@ The following backends are currently implemented:
     A postgres backend using version 3.2.4 or newer of the
     `psycopg3 <https://www.psycopg.org/psycopg3/docs/>`_ async driver
 
+
+Community backends
+++++++++++++++++++
+
+The following backends are maintained by the community and are not part of Litestar itself:
+
+`beat-litestar <https://github.com/psrockstar098/beat-erlang/tree/main/integrations/litestar>`_
+    A backend (``BeatChannelsBackend``) backed by `BEAT <https://github.com/psrockstar098/beat-erlang>`_,
+    a Zig key/value and pub/sub server. It implements the
+    :class:`ChannelsBackend <litestar.channels.backends.base.ChannelsBackend>` interface, including
+    optional per-channel :term:`history` replay, and the same package also provides a
+    :doc:`store</usage/stores>`, so a single BEAT server can replace Redis for sessions, caching
+    and channels.
+
 Integrating with websocket handlers
 -----------------------------------
 
